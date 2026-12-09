@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { BarChart3, Coffee, Eye, EyeOff, Flag, Image, Plus, Search, Settings2 } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { ArrowLeft, BarChart3, Coffee, Eye, EyeOff, Flag, Image, Plus, Search, Settings2 } from 'lucide-react'
 import { areas } from './data'
 import { activeCafes, activePhotos, findAccount, useApp } from './store'
 import { CafeThumb, Dialog, Empty, PhotoImage, dateLabel } from './ui'
@@ -93,7 +94,13 @@ export function Admin() {
 
   return (
     <main className="page-shell inner-page admin-page">
-      <header className="page-intro"><span className="page-icon"><Settings2 size={24} /></span><h1>관리자</h1><p>데모의 카페와 사진 신고를 관리해 보세요.</p></header>
+      <Link className="back-link" to="/"><ArrowLeft size={17} /> 서비스로 돌아가기</Link>
+      <header className="page-intro">
+        <span className="page-icon"><Settings2 size={24} /></span>
+        <h1>관리자</h1>
+        <p>데모의 카페와 사진 신고를 관리해 보세요.</p>
+        <p className="admin-demo-note">데모에서는 상단 메뉴에서 바로 체험할 수 있어요. 실서비스에서는 별도 관리자 주소에서 로그인해요.</p>
+      </header>
       <div className="admin-tabs" aria-label="관리 메뉴">
         {tabs.map((item) => <button key={item.id} type="button" aria-pressed={item.id === tab} onClick={() => setTab(item.id)}>{item.label}{item.id === 'reports' && pending > 0 && <span>{pending}</span>}</button>)}
       </div>

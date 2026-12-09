@@ -32,6 +32,7 @@ function Header() {
       <NavLink to="/" end><Map size={18} /> 지도 탐색</NavLink>
       <NavLink to="/feed"><Images size={18} /> 사진 피드</NavLink>
       <NavLink to="/my-map"><MapPin size={18} /> 나만의 지도</NavLink>
+      <NavLink to="/admin"><Settings2 size={18} /> 관리자</NavLink>
     </nav>
     <div className="header-actions">
       <Link className="button button-primary header-upload" to="/upload"><Camera size={18} /> 사진 올리기</Link>
