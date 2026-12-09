@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.claude/
+*.md
+!README.md
+.DS_Store
