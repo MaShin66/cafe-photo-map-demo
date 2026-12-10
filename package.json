@@ -1,13 +1,13 @@
 {
-  "name": "cafe-photo-map-demo-v2",
+  "name": "cafe-photo-map-demo",
   "private": true,
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --port 5211 --strictPort",
+    "dev": "vite --port 5210 --strictPort",
     "build": "vite build && cp dist/index.html dist/404.html",
-    "preview": "vite preview --port 5211 --strictPort",
-    "deploy": "BASE=/cafe-photo-map-demo-v2/ npm run build && cd dist && touch .nojekyll && rm -rf .git && git init -q -b gh-pages && git add -A && git commit -qm deploy && git push -qf https://github.com/MaShin66/cafe-photo-map-demo-v2.git gh-pages"
+    "preview": "vite preview --port 5210 --strictPort",
+    "deploy": "BASE=/cafe-photo-map-demo/ npm run build && cd dist && touch .nojekyll && rm -rf .git && git init -q -b gh-pages && git add -A && git commit -qm deploy && git push -qf https://github.com/MaShin66/cafe-photo-map-demo.git gh-pages"
   },
   "dependencies": {
     "leaflet": "1.9.4",

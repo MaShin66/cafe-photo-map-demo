@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-브라우저에서 [http://localhost:5211/](http://localhost:5211/)에 접속합니다. 정적 빌드는 `npm run build`로 생성합니다. 저장소 하위 경로용 빌드는 `BASE=/cafe-photo-map-demo-v2/ npm run build`입니다. 이 명령은 로컬 `dist/`에 빌드합니다.
+브라우저에서 [http://localhost:5210/](http://localhost:5210/)에 접속합니다. 정적 빌드는 `npm run build`로 생성합니다. 저장소 하위 경로용 빌드는 `BASE=/cafe-photo-map-demo/ npm run build`입니다. 이 명령은 로컬 `dist/`에 빌드합니다.
 
 ## 둘러보기
 
